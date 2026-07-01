@@ -74,3 +74,36 @@ This journal helps me track progress, identify what I learned each week, and sta
 GitHub:
 LinkedIn:
 Portfolio:
+
+# AI Engineering Dashboard
+
+## Goal
+Become an AI Platform Engineer by July 2027.
+
+## Progress
+
+### Learn
+- [ ] Python Basics
+- [ ] Git
+- [ ] APIs
+- [ ] FastAPI
+- [ ] Docker
+- [ ] AI Agents
+
+### Build
+- [ ] Calculator
+- [ ] Task Manager
+- [ ] Portfolio
+- [ ] AI Chatbot
+
+### Earn
+- [ ] First $10
+- [ ] First freelance project
+- [ ] First $100
+- [ ] First recurring client
+- [ ] First tech job
+
+### Deploy
+- [ ] GitHub
+- [ ] Portfolio website
+- [ ] First live application
